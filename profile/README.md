@@ -22,6 +22,7 @@ The repositories here are git projects and read-only mirrors:
 
 | Repository | What |
 |------------|------|
+| [cocon](https://github.com/SliTazOS/cocon) | Cocon, the SliTaz desktop: light GTK3 tools on Openbox (mirror of [hg.slitaz.org/cocon](https://hg.slitaz.org/cocon)) |
 | [tazlab](https://github.com/SliTazOS/tazlab) | Build, develop and cook SliTaz packages from any GNU/Linux distribution |
 | [tazterm](https://github.com/SliTazOS/tazterm) | Light GTK3/VTE terminal with split panes, made for AI coding agents |
 | [soie](https://github.com/SliTazOS/soie) | Light web engine in plain C99 (mirror of [hg.slitaz.org/soie](https://hg.slitaz.org/soie)) |
